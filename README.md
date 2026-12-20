@@ -62,6 +62,11 @@ Commandes réservées à l'humain (refusées à l'agent) : `reflog expire|delete
 
 `git-agent-guard.ps1` classe chaque commande git : lecture (rien), effets de bord (`ask`), destructif ou réservé (`deny`). Il refuse aussi les redirections de sortie de git vers des fichiers, l'affichage d'identifiants non masqués et les écritures dans `.git`. Il bloque (exit 2) toute entrée illisible ou toute erreur interne. Il ne peut pas être désactivé par une variable d'environnement. C'est une analyse textuelle et non une sandbox : voir `docs/SECURITY.md`.
 
+## Documentation
+
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) : organisation de l'agent, des Skills et du routage.
+- [docs/SECURITY.md](docs/SECURITY.md) : modèle de sécurité, ce que le hook couvre et ne couvre pas.
+
 ## Tests
 
 ```
