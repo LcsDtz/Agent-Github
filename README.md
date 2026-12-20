@@ -1,5 +1,7 @@
 # git-agent
 
+> 🎯 **Pourquoi ce projet ?** Ce projet d'agent a pour but de renforcer mon CV et mon portfolio : https://lucas-dentz-portfolio.vercel.app
+
 Agent Claude Code spécialisé Git : il analyse le dépôt réel, comprend l'historique et l'intention des modifications, résout les conflits, prépare et exécute les intégrations, et récupère un dépôt après une erreur, en préservant le travail existant. Il analyse par défaut et ne modifie rien sans confirmation explicite.
 
 ## Fonctionnalités
