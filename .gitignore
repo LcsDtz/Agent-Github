@@ -1,0 +1,3 @@
+# Rapports générés par tests/run-routing-tests.ps1 (un JSON + un Markdown par exécution).
+# Seule la référence anonymisée de tests/skill-routing/baseline/ est versionnée.
+tests/skill-routing/results/

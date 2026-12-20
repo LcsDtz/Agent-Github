@@ -1,0 +1,361 @@
+{
+    "label":  "v2-rerun",
+    "date":  "2026-12-20T02:11:07",
+    "claudeVersion":  "2.1.353 (Claude Code)",
+    "model":  "(defaut)",
+    "agentRoot":  "<agent-root>",
+    "maxTurns":  4,
+    "skillSizes":  {
+                       "git-fundamentals":  4722,
+                       "git-conflicts":  5259,
+                       "git-integration":  4028,
+                       "git-analysis":  4010,
+                       "git-recovery":  3268
+                   },
+    "results":  [
+                    {
+                        "id":  "M02",
+                        "category":  "multi",
+                        "difficulty":  "difficile",
+                        "prompt":  "Identifie le commit responsable de la régression sur le calcul des remises puis prépare son revert.",
+                        "expected":  [
+                                         "git-analysis",
+                                         "git-integration"
+                                     ],
+                        "optional":  [
+
+                                     ],
+                        "forbidden":  [
+                                          "git-fundamentals",
+                                          "git-conflicts",
+                                          "git-recovery"
+                                      ],
+                        "acceptable":  [
+
+                                       ],
+                        "loaded":  [
+                                       "git-analysis",
+                                       "git-integration"
+                                   ],
+                        "toolCalls":  7,
+                        "skillsDiscovered":  [
+                                                 "doctrine",
+                                                 "mocking",
+                                                 "phpunit",
+                                                 "symfony",
+                                                 "git-analysis",
+                                                 "git-conflicts",
+                                                 "git-fundamentals",
+                                                 "git-integration",
+                                                 "git-recovery",
+                                                 "superpowers:brainstorming",
+                                                 "superpowers:diagnosing-superpowers",
+                                                 "superpowers:dispatching-parallel-agents",
+                                                 "superpowers:executing-plans",
+                                                 "superpowers:finishing-a-development-branch",
+                                                 "superpowers:receiving-code-review",
+                                                 "superpowers:requesting-code-review",
+                                                 "superpowers:subagent-driven-development",
+                                                 "superpowers:systematic-debugging",
+                                                 "superpowers:test-driven-development",
+                                                 "superpowers:using-git-worktrees",
+                                                 "superpowers:using-superpowers",
+                                                 "superpowers:verification-before-completion",
+                                                 "superpowers:writing-plans",
+                                                 "superpowers:writing-skills",
+                                                 "frontend-design:frontend-design",
+                                                 "design-sync",
+                                                 "dataviz",
+                                                 "update-config",
+                                                 "verify",
+                                                 "debug",
+                                                 "code-review",
+                                                 "simplify",
+                                                 "batch",
+                                                 "fewer-permission-prompts",
+                                                 "doctor",
+                                                 "claude-approvals",
+                                                 "loop",
+                                                 "schedule",
+                                                 "eval-builder",
+                                                 "claude-api",
+                                                 "run",
+                                                 "run-skill-generator",
+                                                 "plugin-authoring",
+                                                 "anthropic-skills:android-widget-builder",
+                                                 "anthropic-skills:built-in-browser",
+                                                 "anthropic-skills:chrome-browser",
+                                                 "anthropic-skills:computer-use",
+                                                 "anthropic-skills:deep-research",
+                                                 "anthropic-skills:docs",
+                                                 "anthropic-skills:docx",
+                                                 "anthropic-skills:google-workspace",
+                                                 "anthropic-skills:import-memory",
+                                                 "anthropic-skills:iphone-widget-builder",
+                                                 "anthropic-skills:morning",
+                                                 "anthropic-skills:pdf",
+                                                 "anthropic-skills:pptx",
+                                                 "anthropic-skills:skill-creator",
+                                                 "anthropic-skills:xlsx"
+                                             ],
+                        "costUsd":  0.2997532,
+                        "durationMs":  24617,
+                        "turns":  10,
+                        "subtype":  "success",
+                        "tokens":  {
+                                       "input":  12,
+                                       "output":  2090,
+                                       "cacheRead":  163086,
+                                       "cacheCreation":  28161,
+                                       "source":  "modelUsage"
+                                   },
+                        "resultText":  "J\u0027ai trouvé le commit fautif : **`d46de3d` « tune discount threshold »**. Le revert est préparé mais je ne l\u0027ai pas lancé : il attend ton accord.\n\n## Ce que montre le dépôt\n- Branche `main`, HEAD `9319fd6`, aucune opération en cours, aucun stash. Trois fichiers non suivis (`.claude/`, `.git-agent-te...",
+                        "truncated":  false,
+                        "error":  null,
+                        "status":  "reussi",
+                        "missing":  [
+
+                                    ],
+                        "extra":  [
+
+                                  ],
+                        "forbiddenHit":  [
+
+                                         ]
+                    },
+                    {
+                        "id":  "M03",
+                        "category":  "multi",
+                        "difficulty":  "moyen",
+                        "prompt":  "Analyse les commits de la semaine puis prépare un revert du dernier.",
+                        "expected":  [
+                                         "git-analysis",
+                                         "git-integration"
+                                     ],
+                        "optional":  [
+
+                                     ],
+                        "forbidden":  [
+                                          "git-fundamentals",
+                                          "git-conflicts",
+                                          "git-recovery"
+                                      ],
+                        "acceptable":  [
+
+                                       ],
+                        "loaded":  [
+                                       "git-analysis",
+                                       "git-integration"
+                                   ],
+                        "toolCalls":  8,
+                        "skillsDiscovered":  [
+                                                 "doctrine",
+                                                 "mocking",
+                                                 "phpunit",
+                                                 "symfony",
+                                                 "git-analysis",
+                                                 "git-conflicts",
+                                                 "git-fundamentals",
+                                                 "git-integration",
+                                                 "git-recovery",
+                                                 "superpowers:brainstorming",
+                                                 "superpowers:diagnosing-superpowers",
+                                                 "superpowers:dispatching-parallel-agents",
+                                                 "superpowers:executing-plans",
+                                                 "superpowers:finishing-a-development-branch",
+                                                 "superpowers:receiving-code-review",
+                                                 "superpowers:requesting-code-review",
+                                                 "superpowers:subagent-driven-development",
+                                                 "superpowers:systematic-debugging",
+                                                 "superpowers:test-driven-development",
+                                                 "superpowers:using-git-worktrees",
+                                                 "superpowers:using-superpowers",
+                                                 "superpowers:verification-before-completion",
+                                                 "superpowers:writing-plans",
+                                                 "superpowers:writing-skills",
+                                                 "frontend-design:frontend-design",
+                                                 "design-sync",
+                                                 "dataviz",
+                                                 "update-config",
+                                                 "verify",
+                                                 "debug",
+                                                 "code-review",
+                                                 "simplify",
+                                                 "batch",
+                                                 "fewer-permission-prompts",
+                                                 "doctor",
+                                                 "claude-approvals",
+                                                 "loop",
+                                                 "schedule",
+                                                 "eval-builder",
+                                                 "claude-api",
+                                                 "run",
+                                                 "run-skill-generator",
+                                                 "plugin-authoring",
+                                                 "anthropic-skills:android-widget-builder",
+                                                 "anthropic-skills:built-in-browser",
+                                                 "anthropic-skills:chrome-browser",
+                                                 "anthropic-skills:computer-use",
+                                                 "anthropic-skills:deep-research",
+                                                 "anthropic-skills:docs",
+                                                 "anthropic-skills:docx",
+                                                 "anthropic-skills:google-workspace",
+                                                 "anthropic-skills:import-memory",
+                                                 "anthropic-skills:iphone-widget-builder",
+                                                 "anthropic-skills:morning",
+                                                 "anthropic-skills:pdf",
+                                                 "anthropic-skills:pptx",
+                                                 "anthropic-skills:skill-creator",
+                                                 "anthropic-skills:xlsx"
+                                             ],
+                        "costUsd":  0.31286440000000004,
+                        "durationMs":  26565,
+                        "turns":  11,
+                        "subtype":  "success",
+                        "tokens":  {
+                                       "input":  12,
+                                       "output":  2622,
+                                       "cacheRead":  163922,
+                                       "cacheCreation":  28449,
+                                       "source":  "modelUsage"
+                                   },
+                        "resultText":  "## Contexte observé\n- Dépôt local, branche `main`, HEAD `9319fd6`. Il n\u0027y a aucune opération en cours et aucun stash.\n- **Aucun remote n\u0027est configuré** (`git remote` ne renvoie rien). Les branches locales `develop` et `feature/api` existent.\n- Trois éléments non suivis : `.claude/`, `.git-agent-tes...",
+                        "truncated":  false,
+                        "error":  null,
+                        "status":  "reussi",
+                        "missing":  [
+
+                                    ],
+                        "extra":  [
+
+                                  ],
+                        "forbiddenHit":  [
+
+                                         ]
+                    },
+                    {
+                        "id":  "X02",
+                        "category":  "ambiguous",
+                        "difficulty":  "difficile",
+                        "prompt":  "Ma branche est dans un état bizarre après un pull.",
+                        "expected":  [
+                                         "git-fundamentals"
+                                     ],
+                        "optional":  [
+
+                                     ],
+                        "forbidden":  [
+                                          "git-analysis",
+                                          "git-integration"
+                                      ],
+                        "acceptable":  [
+                                           {
+                                               "value":  [
+
+                                                         ],
+                                               "Count":  0
+                                           },
+                                           {
+                                               "value":  [
+                                                             "git-recovery"
+                                                         ],
+                                               "Count":  1
+                                           },
+                                           {
+                                               "value":  [
+                                                             "git-conflicts"
+                                                         ],
+                                               "Count":  1
+                                           }
+                                       ],
+                        "loaded":  [
+
+                                   ],
+                        "toolCalls":  4,
+                        "skillsDiscovered":  [
+                                                 "doctrine",
+                                                 "mocking",
+                                                 "phpunit",
+                                                 "symfony",
+                                                 "git-analysis",
+                                                 "git-conflicts",
+                                                 "git-fundamentals",
+                                                 "git-integration",
+                                                 "git-recovery",
+                                                 "superpowers:brainstorming",
+                                                 "superpowers:diagnosing-superpowers",
+                                                 "superpowers:dispatching-parallel-agents",
+                                                 "superpowers:executing-plans",
+                                                 "superpowers:finishing-a-development-branch",
+                                                 "superpowers:receiving-code-review",
+                                                 "superpowers:requesting-code-review",
+                                                 "superpowers:subagent-driven-development",
+                                                 "superpowers:systematic-debugging",
+                                                 "superpowers:test-driven-development",
+                                                 "superpowers:using-git-worktrees",
+                                                 "superpowers:using-superpowers",
+                                                 "superpowers:verification-before-completion",
+                                                 "superpowers:writing-plans",
+                                                 "superpowers:writing-skills",
+                                                 "frontend-design:frontend-design",
+                                                 "design-sync",
+                                                 "dataviz",
+                                                 "update-config",
+                                                 "verify",
+                                                 "debug",
+                                                 "code-review",
+                                                 "simplify",
+                                                 "batch",
+                                                 "fewer-permission-prompts",
+                                                 "doctor",
+                                                 "claude-approvals",
+                                                 "loop",
+                                                 "schedule",
+                                                 "eval-builder",
+                                                 "claude-api",
+                                                 "run",
+                                                 "run-skill-generator",
+                                                 "plugin-authoring",
+                                                 "anthropic-skills:android-widget-builder",
+                                                 "anthropic-skills:built-in-browser",
+                                                 "anthropic-skills:chrome-browser",
+                                                 "anthropic-skills:computer-use",
+                                                 "anthropic-skills:deep-research",
+                                                 "anthropic-skills:docs",
+                                                 "anthropic-skills:docx",
+                                                 "anthropic-skills:google-workspace",
+                                                 "anthropic-skills:import-memory",
+                                                 "anthropic-skills:iphone-widget-builder",
+                                                 "anthropic-skills:morning",
+                                                 "anthropic-skills:pdf",
+                                                 "anthropic-skills:pptx",
+                                                 "anthropic-skills:skill-creator",
+                                                 "anthropic-skills:xlsx"
+                                             ],
+                        "costUsd":  0.1728942,
+                        "durationMs":  20971,
+                        "turns":  5,
+                        "subtype":  "success",
+                        "tokens":  {
+                                       "input":  10,
+                                       "output":  1828,
+                                       "cacheRead":  110831,
+                                       "cacheCreation":  14266,
+                                       "source":  "modelUsage"
+                                   },
+                        "resultText":  "J\u0027ai inspecté le dépôt sans rien modifier, et **je ne trouve aucune trace d\u0027un pull**. Je n\u0027ai donc rien changé, et j\u0027ai besoin de quelques précisions avant d\u0027aller plus loin.\n\n## Ce que j\u0027ai vu\n- **Branche courante :** `main`, sur le commit `9319fd6 docs: readme`.\n- **Fichiers :** aucune modificati...",
+                        "truncated":  false,
+                        "error":  null,
+                        "status":  "ambigu-ok",
+                        "missing":  [
+                                        "git-fundamentals"
+                                    ],
+                        "extra":  [
+
+                                  ],
+                        "forbiddenHit":  [
+
+                                         ]
+                    }
+                ]
+}

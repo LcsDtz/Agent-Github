@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git diff)",
+      "Bash(git diff *)",
+      "Bash(git show *)",
+      "Bash(git rev-parse *)",
+      "Bash(git merge-base *)",
+      "PowerShell(git status)",
+      "PowerShell(git status *)",
+      "PowerShell(git log *)",
+      "PowerShell(git diff)",
+      "PowerShell(git diff *)",
+      "PowerShell(git show *)",
+      "PowerShell(git rev-parse *)",
+      "PowerShell(git merge-base *)"
+    ],
+    "deny": [
+      "Bash(git filter-branch *)",
+      "Bash(git filter-repo *)",
+      "Bash(git reflog expire *)",
+      "Bash(git reflog delete *)",
+      "Bash(git gc --prune=now)",
+      "Bash(git gc --prune=now *)",
+      "Bash(git gc --prune=all)",
+      "Bash(git prune)",
+      "Bash(git prune *)",
+      "PowerShell(git filter-branch *)",
+      "PowerShell(git filter-repo *)",
+      "PowerShell(git reflog expire *)",
+      "PowerShell(git reflog delete *)",
+      "PowerShell(git gc --prune=now)",
+      "PowerShell(git gc --prune=now *)",
+      "PowerShell(git gc --prune=all)",
+      "PowerShell(git prune)",
+      "PowerShell(git prune *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": [
+              "-NoProfile",
+              "-NonInteractive",
+              "-ExecutionPolicy",
+              "Bypass",
+              "-File",
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/git-agent-guard.ps1"
+            ],
+            "timeout": 30,
+            "onFailure": "block",
+            "statusMessage": "git-agent-guard"
+          }
+        ]
+      }
+    ]
+  }
+}
